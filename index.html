@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CNN–ViT Hybrid | PBL 2026</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #060b1a;
+      color: #eaeaff;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      color: #6aa8ff;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0.9;
+    }
+
+    .card {
+      background: #0b1228;
+      margin: 30px auto;
+      padding: 30px;
+      border-radius: 16px;
+      width: 85%;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      width: 85%;
+      margin: auto;
+    }
+
+    .highlight {
+      border: 2px solid #2effa1;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    a {
+      color: #2effa1;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>PBL 2026 – Dept. of Computer Science & Engineering</h2>
+</header>
+
+<section class="hero">
+  <p><strong>Registration Number:</strong> 2427030108</p>
+  <h1>Detection of Breast Cancer Using CNN–ViT Hybrid Model</h1>
+  <p>
+    This project proposes a hybrid deep learning architecture combining
+    Convolutional Neural Networks (CNN) and Vision Transformers (ViT)
+    to improve accuracy in mammography-based breast cancer detection.
+  </p>
+</section>
+
+<div class="card">
+  <h2>Problem Statement</h2>
+  <p>
+    Early detection of breast cancer is critical, yet traditional diagnostic
+    systems suffer from high false positives and human dependency.
+    This project aims to automate detection using deep learning for
+    higher accuracy and reliability.
+  </p>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h3>Dataset / Input</h3>
+    <p>
+      MIAS mammography dataset sourced from Kaggle.
+      Images are resized, normalized, and augmented before training.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Model / Architecture</h3>
+    <p>
+      CNN extracts spatial features while ViT captures long-range
+      dependencies. Features are fused for final classification.
+    </p>
+  </div>
+
+  <div class="card highlight">
+    <h3>Live Execution</h3>
+    <p>
+      <a href="https://github.com/kashishjaiswal0515-ui/CNN-ViT-Hybrid/blob/main/cancer.ipynb" target="_blank">
+        View Code / Demo
+      </a>
+    </p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Results & Analysis</h2>
+  <p>
+    The hybrid CNN–ViT model achieves higher accuracy compared to
+    conventional CNN-only approaches, demonstrating improved
+    feature representation and classification performance.
+  </p>
+</div>
+
+<footer>
+  © 2026 | CNN–ViT Hybrid Breast Cancer Detection | PBL Project
+</footer>
+
+</body>
+</html>
